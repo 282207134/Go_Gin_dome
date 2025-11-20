@@ -21,6 +21,8 @@
 ├── README.md           # 项目说明（本文件）
 ├── API_DOCS.md         # API 详细文档
 ├── LEARNING_GUIDE.md   # 学习指南
+├── KEYS_SETUP_GUIDE.md # 密钥配置获取指南
+├── QUICK_START.md      # 快速开始指南
 ├── config/             # 配置文件
 │   └── config.go       # 应用配置
 ├── db/                 # 数据库相关
@@ -111,6 +113,16 @@ export DB_PATH=./data/app.db
 
 go run main.go
 ```
+
+### 🔑 密钥配置
+
+项目需要一些密钥和配置信息才能正常运行，包括 JWT 密钥、Redis 凭据等。详细的获取指南请查看 [**密钥配置获取指南**](KEYS_SETUP_GUIDE.md)。
+
+该指南包含：
+- JWT 密钥生成方法
+- Redis 服务获取和配置
+- 第三方服务 API 密钥获取
+- 安全最佳实践
 
 ## 📖 核心概念学习
 

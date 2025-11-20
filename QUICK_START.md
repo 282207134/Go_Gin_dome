@@ -8,7 +8,19 @@
 go mod download
 ```
 
-### 步骤 2：运行应用
+### 步骤 2：配置环境（可选）
+
+如果需要自定义配置，可以复制环境配置文件：
+
+```bash
+# 复制配置文件
+cp .env.example .env
+
+# 编辑配置文件（可选）
+# 详细配置指南请查看：KEYS_SETUP_GUIDE.md
+```
+
+### 步骤 3：运行应用
 
 ```bash
 go run main.go
@@ -144,6 +156,7 @@ go run main.go
 | README.md | 项目总体说明和特点 |
 | API_DOCS.md | 完整的 API 文档，包含所有端点说明 |
 | LEARNING_GUIDE.md | 详细的学习指南，包含核心概念讲解 |
+| KEYS_SETUP_GUIDE.md | 密钥配置获取指南，说明如何获取各种密钥 |
 | QUICK_START.md | 本文件，5分钟快速开始指南 |
 | main.go | 应用入口 |
 | config/ | 配置文件 |
@@ -157,7 +170,8 @@ go run main.go
 1. **查看完整文档**：打开 `README.md` 了解项目概况
 2. **学习 API 文档**：查看 `API_DOCS.md` 了解所有 API 端点
 3. **系统学习**：按照 `LEARNING_GUIDE.md` 逐步学习
-4. **修改代码**：尝试修改代码，增加新功能
+4. **配置密钥**：查看 `KEYS_SETUP_GUIDE.md` 了解如何获取所需密钥
+5. **修改代码**：尝试修改代码，增加新功能
 
 ## 遇到问题？
 
@@ -200,6 +214,7 @@ go build -o gin-app
 - 详细文档：[README.md](README.md)
 - API 文档：[API_DOCS.md](API_DOCS.md)
 - 学习指南：[LEARNING_GUIDE.md](LEARNING_GUIDE.md)
+- 密钥配置指南：[KEYS_SETUP_GUIDE.md](KEYS_SETUP_GUIDE.md)
 - Gin 官网：https://gin-gonic.com/
 
 ---
