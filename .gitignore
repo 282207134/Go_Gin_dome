@@ -1,0 +1,43 @@
+# 可执行文件
+gin-app
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+app.db
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Go 相关
+vendor/
+.venv/
+dist/
+build/
+
+# 环境变量文件
+.env
+.env.local
+
+# 输出目录
+output/
+out/
+bin/
+
+# 依赖文件
+go.sum
