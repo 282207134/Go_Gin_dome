@@ -1,0 +1,48 @@
+# Git 文件
+.git
+.gitignore
+.gitattributes
+
+# IDE 文件
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# 依赖文件
+vendor
+go.sum
+
+# 系统文件
+.DS_Store
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 构建输出
+gin-app
+gin-app-linux
+gin-app.exe
+gin-app-mac
+dist
+build
+
+# 日志文件
+*.log
+
+# 临时文件
+tmp
+temp
+.env.local
+
+# 测试文件
+*_test.go
+*.test
+
+# 文档
+*.md
+examples
+tests
