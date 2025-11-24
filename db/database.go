@@ -5,7 +5,7 @@ import (
 
 	"github.com/example/gin-learning/config"
 	"github.com/example/gin-learning/models"
-	"gorm.io/driver/sqlite"
+	sqlite "github.com/glebarez/sqlite"
 	"gorm.io/gorm"
 )
 

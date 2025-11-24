@@ -7,7 +7,7 @@ package main
 import (
 	"fmt"
 
-	"gorm.io/driver/sqlite"
+	sqlite "github.com/glebarez/sqlite"
 	"gorm.io/gorm"
 )
 

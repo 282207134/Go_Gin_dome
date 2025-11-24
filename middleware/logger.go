@@ -32,13 +32,14 @@ func RequestLogMiddleware() gin.HandlerFunc {
 			statusText = "ERROR"
 		}
 
-		// 输出日志
+		// 输出包含客户端IP的日志，格式化输出
 		fmt.Printf(
-			"[%s] %s | %d | %13v | %s %s\n",
+			"[%s] %s | %d | %13v | %s | %s %s\n",
 			statusText,
 			time.Now().Format("2006-01-02 15:04:05"),
 			statusCode,
 			latency,
+			clientIP,
 			method,
 			path,
 		)
